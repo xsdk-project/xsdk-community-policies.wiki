@@ -57,7 +57,7 @@ Spack packages analyzed at commit: acfa2ea0188129fd1e683fe8e146256b1a695d5c  Dat
 * petsc
 
 **float**: 1 match in xsdk . 3 packages in spack (trilinos, grackle, mumps)
-* trilinos. 'Enable single precision (float) numbers in Trilinos'
+* trilinos. 'Enable single precision (float) numbers in Trilinos' default=False
 
 **single**: None in xsdk. 2 packages in Spack (both default to False)
 
