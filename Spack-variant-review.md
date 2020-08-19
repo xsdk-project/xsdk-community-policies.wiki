@@ -4,7 +4,7 @@ _Initial review on: August 18th 2020_
 
 This looks at common variants used in xSDK in order to determine naming conventions.
 
-xSDK includes 24 packages: 22 libraries and 2 applications.
+xSDK includes 24 packages: 22 libraries and 2 applications. Below are the package directory names in Spack.
 
 **Libs**: butterflypack    dealii  hypre  mfem     petsc     phist   precice  py-libensemble  strumpack  superlu    trilinos
 amrex     datatransferkit  ginkgo  magma  omega-h    plasma  pumi     slepc           sundials   tasmanian
@@ -13,7 +13,7 @@ amrex     datatransferkit  ginkgo  magma  omega-h    plasma  pumi     slepc     
 
 Where an analysis is given of default value for variants it is based on the variant declaration line.
 
-**_Note_**: Due to the nature of searching for alternative option names, I cannot be sure this is comprehensive. However, significant effort was made to search for alternatives option names.
+**_Note_**: Due to the nature of searching for alternative option names, I cannot be sure this is comprehensive. However, significant effort was made to search for alternatives option names. Feel free to update.
 
 Spack packages analyzed at commit: acfa2ea0188129fd1e683fe8e146256b1a695d5c  Date: Wed Aug 5 09:19:22 2020 -0700
 
@@ -62,8 +62,8 @@ Spack packages analyzed at commit: acfa2ea0188129fd1e683fe8e146256b1a695d5c  Dat
 **single**: None in xsdk. 2 packages in Spack (both default to False)
 
 **precision**: 2 packages in xsdk. Total of 5 packages in Spack (all diff value options).
-* (amrex) multi-value: values=('single', 'double')) Default='double'
-* (sundials) multi-value: values=('single', 'double', 'extended') Default='double'
+* amrex  - multi-value: values=('single', 'double')) Default='double'
+* sundials  - multi-value: values=('single', 'double', 'extended') Default='double'
 
 Other Spack packages with options:
 * comd - boolean option - default=True
