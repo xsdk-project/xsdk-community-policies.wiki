@@ -139,4 +139,15 @@ xsdk packages:
 * tasmanian   values=('Debug', 'Release'))                    default='Release'
 * dealii      values=('Debug', 'Release', 'DebugRelease'))    default='DebugRelease'
 
+**Other Spack packages options (values) for build_type**
+* RelWithDebInfo
+* RelWithDebug
+* FastDebug
+* DebugRelease
+* MinSizeRel
+* CodeCoverage
+* Production
+* Coverage
+
+
 
