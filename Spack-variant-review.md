@@ -78,7 +78,8 @@ Other Spack packages with options:
 * _single_precision_: One package in spack (spfft) - default False
 * _singleprecision_: One package in spack (regcm) - default False
 * _real64_: One package in spack (metis) - default False
-
+* _quad_: Three packages in Spack. All default False. E.g. 'Enable quad precision'
+* _half_: Two packages in Spack. Both supporting FP16 precision.
 
 ***
 
